@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o keyboard-v5.zip -d pro
+      - run: unzip -o keyboard-v6.zip -d pro
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
